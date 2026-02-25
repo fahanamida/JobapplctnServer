@@ -1,0 +1,15 @@
+{
+  "jobs": [
+    {
+      "id": "1772041192604",
+      "name": "anaga",
+      "phone": "9874563210",
+      "email": "anaga@gmail.com",
+      "education": "B.com",
+      "location": "Malappuram",
+      "companyName": "infotech",
+      "companyLocation": "Delhi",
+      "status": "Pending"
+    }
+  ]
+}
